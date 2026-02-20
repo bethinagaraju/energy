@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Header from '../components/Header';
+import './Home.css';
 
 const Home: React.FC = () => {
   return (
@@ -138,7 +139,8 @@ const Home: React.FC = () => {
         </section>
 
         <section className="two-col-block two-col-block-height">
-          <div className="container">
+            
+            <div className="container">
             <div className="two-col-wrapper">
               <div className="two-col-content">
                 <h2 className="theme-1-head">ABOUT BHARAT ELECTRICITY SUMMIT</h2>
@@ -155,21 +157,18 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
-              {/* <div className="two-col-media">
-                <div id="player" className="js-youtube-player" data-plyr-provider="youtube" data-plyr-embed-id="vv6LlBrSRV8" data-poster=""></div>
-              </div> */}
+
 
               <div className="two-col-media">
-  <iframe
-    width="100%"
-    height="400"
-    src="https://www.youtube.com/embed/vv6LlBrSRV8"
-    title="YouTube video player"
-    frameBorder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowFullScreen
-  ></iframe>
-</div>
+                <iframe
+                  width="100%"
+                  src="https://www.youtube.com/embed/vv6LlBrSRV8"
+                  title="YouTube video player"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                ></iframe>
+              </div>
 
             </div>
           </div>
