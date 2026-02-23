@@ -40,8 +40,14 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <div id="root"></div>
+    <!-- Tailwind CDN for quick local/dev verification (remove for production) -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script type="module" src="/src/main.tsx"></script>
     <script src="/scripts/core.js"></script>
-    <script src="/scripts/maind3cb.js"></script>
+        <!-- Provide safe no-op fallbacks for legacy scripts that expect global functions -->
+        <script>
+            window.syncAccordionHeadHeights = window.syncAccordionHeadHeights || function(){};
+        </script>
+        <script src="/scripts/maind3cb.js"></script>
 </body>
 </html>

@@ -1,9 +1,22 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
 const Header: React.FC = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.classList.add('menu_active');
+    } else {
+      document.body.classList.remove('menu_active');
+    }
+    return () => {
+      document.body.classList.remove('menu_active');
+    };
+  }, [menuOpen]);
+
   return (
-    <header className="header main_header">
+    <header className={`header main_header ${menuOpen ? 'menu_active' : ''}`}>
       <div className="header__container">
         <div className="header__top-logo">
           <Link to="/" aria-label="Home">
@@ -61,28 +74,41 @@ const Header: React.FC = () => {
         <div className="header__top-date">
           <h6>19-22 March 2026<br />Yashobhoomi, New Delhi, India</h6>
         </div>
-        <div className="header__menu">
-          <ul className="header__menu-list">
+        <div className={`header__menu ${menuOpen ? 'menu_active is-open' : ''}`}>
+          <ul className="header__menu-list" role="menu">
             <li className="first-level">
               <span className="bg__after"></span>
-              <Link to="/exhibition" aria-label="Exhibition"><span>Exhibition</span></Link>
+              <Link to="/exhibition" aria-label="Exhibition"><span>CALLS</span></Link>
               <div className="megamenu-wrapper">
                 <div className="megamenu">
                   <div className="megamenu__header">
                     <div className="megamenu__header-title">
-                      <h4>Exhibition</h4>
+                      <h4>CALLS</h4>
                       <p>Showcasing global innovations, technologies and solutions shaping the future of power and electricity.</p>
                       <div className="nav-head-btn-wrap">
                         <div className="btn-wrap">
+
                           <div className="btn-theme-4">
-                            <Link to="/forms/book-your-stand">Book A Stand</Link>
+                            <Link to="/call-for-abstract">Call for Abstracts</Link>
                           </div>
+
                           <div className="btn-theme-3">
-                            <a href="/media/gsoozvy5/bharat-electricity-summit-2026-event-brochure.pdf" target="_blank">Download Event Brochure</a>
+                            {/* <a href="/media/gsoozvy5/bharat-electricity-summit-2026-event-brochure.pdf" target="_blank">Call for Papers</a> */}
+                            <Link to="/call-for-papers">Call for Papers</Link>
                           </div>
+
+                           <div className="btn-theme-2">
+                            <Link to="/call-for-posters">Call for Posters</Link>
+                          </div>
+                          
                           <div className="btn-theme-1">
-                            <a href="/forms/visitor-registration" target="_blank">VISITOR REGISTRATION</a>
+                            <Link to="/call-for-speakers">Call for Speakers</Link>
                           </div>
+
+                          <div className="btn-theme-3">
+                            <Link to="/call-for-reviewers">Call for Reviewers</Link>
+                          </div>
+
                         </div>
                       </div>
                     </div>
@@ -93,6 +119,9 @@ const Header: React.FC = () => {
                 <img src="/images/icons/down-arrow.svg" alt="" />
               </span>
             </li>
+
+
+
             <li className="first-level">
               <span className="bg__after"></span>
               <Link to="/conference" aria-label="Conference"><span>Conference</span></Link>
@@ -105,10 +134,10 @@ const Header: React.FC = () => {
                       <div className="nav-head-btn-wrap">
                         <div className="btn-wrap">
                           <div className="btn-theme-4">
-                            <Link to="/forms/express-interest-in-speaking">Speaker Interest</Link>
+                            <Link to="/forms/express-interest-in-speaking">About Conference</Link>
                           </div>
                           <div className="btn-theme-3">
-                            <Link to="/forms/delegate-registration">Register Your Delegate Interest</Link>
+                            <Link to="/committee">Committe</Link>
                           </div>
                         </div>
                       </div>
@@ -146,6 +175,8 @@ const Header: React.FC = () => {
                             </ul>
                           </div>
                         </div>
+
+                        
                       </div>
                       <div className="col">
                         <div className="main__menu">
@@ -169,6 +200,17 @@ const Header: React.FC = () => {
                 <img src="/images/icons/down-arrow.svg" alt="" />
               </span>
             </li>
+
+<li className="first-level">
+          <Link className="thirdlevel" to="/sessions">Sessions</Link>
+
+</li>
+
+
+<li className="first-level">
+          <Link className="thirdlevel" to="/conference/women-in-electricity">Speakers</Link>
+</li>
+
             <li className="first-level">
               <span className="bg__after"></span>
               <Link to="/sponsorship" aria-label="Sponsorship"><span>Sponsorship</span></Link>
@@ -219,24 +261,45 @@ const Header: React.FC = () => {
                 <img src="/images/icons/down-arrow.svg" alt="" />
               </span>
             </li>
+
+
+
             <li className="first-level">
               <span className="bg__after"></span>
-              <Link to="/visit" aria-label="Visit"><span>Visit</span></Link>
+              <Link to="/visit" aria-label="Visit"><span>Program</span></Link>
               <div className="megamenu-wrapper">
                 <div className="megamenu">
                   <div className="megamenu__header">
                     <div className="megamenu__header-title">
-                      <h4>Visit</h4>
+                      <h4>Program</h4>
                       <p>Explore the latest technologies, products and services from 500+ global exhibitors — companies driving innovation, infrastructure and investment across generation, transmission, distribution, storage, smart technologies and other critical areas shaping tomorrow's electricity systems.</p>
                       <div className="nav-head-btn-wrap">
+
+
                         <div className="btn-wrap">
                           <div className="btn-theme-4">
-                            <a href="/forms/visitor-registration" target="_blank">VISITOR REGISTRATION</a>
+                            <Link to="/schedule">Programe Schedule</Link>
                           </div>
+
                           <div className="btn-theme-3">
-                            <a href="/media/gsoozvy5/bharat-electricity-summit-2026-event-brochure.pdf" target="_blank">Download Event Brochure</a>
+                            <Link to="/venue">Venue</Link>
                           </div>
+
+                          <div className="btn-theme-1">
+                            <Link to="/important-dates">Important Dates</Link>
+                          </div>
+
+                          <div className="btn-theme-2">
+                            <Link to="/guidelines">Guidelines</Link>
+                          </div>
+
+                          <div className="btn-theme-3">
+                            <Link to="/faq">FAQ</Link>
+                          </div>
+
                         </div>
+
+
                       </div>
                     </div>
                   </div>
@@ -292,84 +355,34 @@ const Header: React.FC = () => {
                 <img src="/images/icons/down-arrow.svg" alt="" />
               </span>
             </li>
+
+
+
             <li className="first-level">
               <span className="bg__after"></span>
-              <Link to="/travel" aria-label="Travel"><span>Travel</span></Link>
+              <Link to="/travel" aria-label="Travel"><span>Register</span></Link>
             </li>
-            <li className="first-level">
+
+
+                        <li className="first-level">
               <span className="bg__after"></span>
-              <Link to="/media" aria-label="Media"><span>Media</span></Link>
-              <div className="megamenu-wrapper">
-                <div className="megamenu">
-                  <div className="megamenu__header">
-                    <div className="megamenu__header-title">
-                      <h4>Media</h4>
-                      <p>Explore Bharat Electricity Summit insights, announcements, content and images of relevance to members of the media.</p>
-                      <div className="nav-head-btn-wrap">
-                        <div className="btn-wrap">
-                          <div className="btn-theme-4">
-                            <Link to="/forms/become-a-media-partner">Become A Media Partner</Link>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="megamenu__menu-list">
-                    <div className="col-wrap">
-                      <div className="col">
-                        <div className="main__menu">
-                          <div className="main__menu-list">
-                            <ul>
-                              <li>
-                                <Link className="thirdlevel" to="/media/2026-media-and-association-partners">2026 Media and Association Partners</Link>
-                              </li>
-                              <li>
-                                <Link className="thirdlevel" to="/media/media-opportunities">Media Opportunities</Link>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="col">
-                        <div className="main__menu">
-                          <div className="main__menu-list">
-                            <ul>
-                              <li>
-                                <a className="thirdlevel" href="/media/qhonrbq2/media-coverage-update-report-delhi-curtain-raiser-pc_bes2026.pdf" target="_blank">Media Coverage</a>
-                              </li>
-                              <li>
-                                <Link className="thirdlevel" to="/media/news-and-insights">News and Insights</Link>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="col">
-                        <div className="main__menu">
-                          <div className="main__menu-list">
-                            <ul>
-                              <li>
-                                <Link className="thirdlevel" to="/media/bes-2026-highlights">BES 2026 Highlights</Link>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <span className="arrow">
-                <img src="/images/icons/down-arrow.svg" alt="" />
-              </span>
+              <Link to="/travel" aria-label="Travel"><span>Contact</span></Link>
             </li>
+
+
+
           </ul>
         </div>
-        <div className="hamburger-icon">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+        <button
+          className={`hamburger-icon ${menuOpen ? 'menu_active is-active' : ''}`}
+          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(prev => !prev)}
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
     </header>
   );

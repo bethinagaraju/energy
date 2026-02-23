@@ -1,4 +1,4 @@
-/* Import original CSS files */
-@import './assets/css/vendorc619.css';
-@import './assets/css/main8f1a.css';
-@import './assets/css/devstylesc25b.css';
+/* App-specific styles (vendor CSS is loaded from index.html). */
+/* Keep this file for any small app-level overrides. */
+
+/* Example: body background handled by Tailwind in index.css */
