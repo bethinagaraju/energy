@@ -1,6 +1,7 @@
 import React from "react";
 import Header from "../components/Header";
 import CallForReviewers from "./CallForReviewers";
+import EndFooter from "../components/EndFooter";
 
 
 const CallForReviewersPage: React.FC = () => {
@@ -22,7 +23,7 @@ const CallForReviewersPage: React.FC = () => {
         </div>
       </section>
 
-      {/* <EndFooter /> */}
+      <EndFooter />
     </div>
   );
 };

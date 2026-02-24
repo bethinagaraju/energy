@@ -1,6 +1,7 @@
 
 import React from "react";
 import Header from "../components/Header";
+import EndFooter from "../components/EndFooter";
 
 // import EndFooter from "./EndFooter";
 
@@ -97,9 +98,11 @@ const ComboKeyDatesAndVenue: React.FC = () => {
         </div>
       </div>
 
-      {/* <div className="mt-12">
+      <div className="mt-12">
         <EndFooter />
-      </div> */}
+      </div>
+
+      {/* <EndFooter/> */}
     </section>
   );
 };

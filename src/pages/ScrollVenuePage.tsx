@@ -3,6 +3,7 @@ import React from "react";
 
 import Header from "../components/Header";
 import VenueTravelPage from "./VenueTravelPage";
+import EndFooter from "../components/EndFooter";
 
 
 const ScrollVenuePage: React.FC = () => {
@@ -30,6 +31,8 @@ const ScrollVenuePage: React.FC = () => {
 
         </div>
       </section>
+
+      <EndFooter />
 
 
     </div>

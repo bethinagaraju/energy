@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="/css/main8f1a.css?v=3.54" />
     <link rel="stylesheet" href="/css/devstylesc25b.css?v=1.46" />
     <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" crossorigin href="https://fonts.gstatic.com/">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,100..900;1,100..900&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;display=swap">
@@ -43,11 +44,13 @@
     <!-- Tailwind CDN for quick local/dev verification (remove for production) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script type="module" src="/src/main.tsx"></script>
-    <script src="/scripts/core.js"></script>
+    <script src="/scripts/core.js" defer></script>
         <!-- Provide safe no-op fallbacks for legacy scripts that expect global functions -->
         <script>
             window.syncAccordionHeadHeights = window.syncAccordionHeadHeights || function(){};
         </script>
-        <script src="/scripts/maind3cb.js"></script>
+        <script src="https://unpkg.com/swiper/swiper-bundle.min.js" defer></script>
+        <script src="/scripts/maind3cb.js" defer></script>
+        <script src="/scripts/banner-init.js" defer></script>
 </body>
 </html>

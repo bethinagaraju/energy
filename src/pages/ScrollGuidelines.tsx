@@ -5,6 +5,7 @@ import React from "react";
 
 import Header from "../components/Header";
 import ConferenceGuidelines from "../components/ConferenceGuidelines";
+import EndFooter from "../components/EndFooter";
 
 
 const ScrollGuidelines: React.FC = () => {
@@ -27,6 +28,7 @@ const ScrollGuidelines: React.FC = () => {
 
         </div>
       </section>
+      <EndFooter />
 
       {/* Marquee Animation (kept if needed) */}
       <style>{`

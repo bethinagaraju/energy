@@ -169,9 +169,11 @@ import {
   ArrowRight
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import EndFooter from "../components/EndFooter";
 
 const CallForSpeakers: React.FC = () => {
   return (
+    <section>
     <div className="max-w-[1000px] mx-auto px-5 py-16 text-gray-800 font-sans">
 
       {/* Header */}
@@ -309,7 +311,13 @@ const CallForSpeakers: React.FC = () => {
           Apply as Speaker
         </Link>
       </div>
+      
+
     </div>
+
+    
+
+    </section>
   );
 };
 

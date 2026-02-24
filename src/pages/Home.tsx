@@ -8,6 +8,8 @@ const Home: React.FC = () => {
     <div>
       <Header />
       <main>
+
+
         <section className="banner-new-bg banner-video banner-second dynamic-banner_spacing">
           <div className="banner-slider">
             <div className="swiper-wrapper">
@@ -20,9 +22,10 @@ const Home: React.FC = () => {
                          height="536" />
                   </picture>
                 </div>
+
                 <div className="container">
                   <div className="banner-wrap">
-                    <h1>ELECTRIFYING GROWTH.<br />EMPOWERING SUSTAINABILITY.<br />CONNECTING GLOBALLY.</h1>
+                    <h1 style={{fontFamily:'roboto, sans-serif'}}>ELECTRIFYING GROWTH.<br />EMPOWERING SUSTAINABILITY.<br />CONNECTING GLOBALLY.</h1>
                     <div className="btn-wrap">
                       <div className="btn-theme-1">
                         <a href="/forms/book-your-stand" className="button__primary">Book your stand</a>
@@ -33,6 +36,8 @@ const Home: React.FC = () => {
                     </div>
                   </div>
                 </div>
+
+
               </div>
               <div className="swiper-slide">
                 <div className="banner-video-wrapp">
@@ -179,7 +184,7 @@ const Home: React.FC = () => {
         <section className="company-slider__wrapper">
           <div className="container">
             <div className="common-head theme-1-head">
-              <h2 className="theme-1-head">Collaborate with India's Strategic Power Companies</h2>
+              <h2 className="theme-1-head text-3xl">Collaborate with India's Strategic Power Companies</h2>
             </div>
           </div>
           <div className="company-img-slider--inner">
@@ -233,7 +238,7 @@ const Home: React.FC = () => {
           <div className="container">
             <div className="events">
               <div className="common-head">
-                <h2 className="theme-1-head">JOIN US AT BHARAT ELECTRICITY SUMMIT</h2>
+                <h2 className="theme-1-head text-3xl">JOIN US AT BHARAT ELECTRICITY SUMMIT</h2>
               </div>
               <div className="our-events--row">
                 <div className="our-events--row-left">
@@ -410,7 +415,7 @@ const Home: React.FC = () => {
         <section className="box__border-module theme-2">
           <div className="container">
             <div className="common-head">
-              <h2 className="theme-1-head">WHY BHARAT ELECTRICITY SUMMIT</h2>
+              <h2 className="theme-1-head text-3xl">WHY BHARAT ELECTRICITY SUMMIT</h2>
               <p>Position your brand at the forefront of global electricity transformation. Here's why industry leaders from around the world choose to exhibit at Bharat Electricity Summit 2026.</p>
             </div>
             <div className="box__border-row box__border-five">
@@ -441,7 +446,7 @@ const Home: React.FC = () => {
         <section className="call-for-paper">
           <div className="container">
             <div className="common-head">
-              <h2 className="theme-1-head">WHO SHOULD EXHIBIT</h2>
+              <h2 className="theme-1-head text-3xl">WHO SHOULD EXHIBIT</h2>
               <p>Bharat Electricity Summit brings together global companies driving innovation, infrastructure and investment across generation, transmission, distribution, storage, smart technologies and other critical areas shaping tomorrow's electricity systems.</p>
             </div>
           </div>
@@ -549,7 +554,7 @@ const Home: React.FC = () => {
             <div className="two__col-slider">
               <div className="two__col-slider-left">
                 <div className="common-head">
-                  <h2 className="theme-3-head">International Buyers Registration</h2>
+                  <h2 className="theme-3-head text-3xl mb-4">International Buyers Registration</h2>
                   <p>The International Buyer–Seller Meet at Bharat Electricity Summit 2026 is a curated B2B programme exclusively for international buyers, offering pre-scheduled one-to-one meetings with leading solution providers from across India's power and electricity sector. The programme is designed to support efficient sourcing, informed procurement decisions and strategic partnership development.</p>
                   <p>Apply to participate in curated Buyer–Seller meetings spanning the full electricity value chain.</p>
                   <div className="btn-wrap">

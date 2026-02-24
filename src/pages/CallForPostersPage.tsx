@@ -1,6 +1,7 @@
 import React from "react";
 import Header from "../components/Header";
 import CallForPosters from "./CallForPosters";
+import EndFooter from "../components/EndFooter";
 
 
 
@@ -29,6 +30,7 @@ const CallForPostersPage: React.FC = () => {
 
 
     </div>
+    <EndFooter/>
     </>
   );
 };

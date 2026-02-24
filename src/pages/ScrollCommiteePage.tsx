@@ -4,6 +4,7 @@ import React from "react";
 
 import Header from "../components/Header";
 import CommitteePage from "./CommitteePage";
+import EndFooter from "../components/EndFooter";
 // import EndFooter from "../components/EndFooter";
 
 const ScrollCommiteePage: React.FC = () => {
@@ -35,7 +36,7 @@ const ScrollCommiteePage: React.FC = () => {
       </section>
 
       {/* Footer */}
-      {/* <EndFooter /> */}
+      <EndFooter />
     </div>
   );
 };

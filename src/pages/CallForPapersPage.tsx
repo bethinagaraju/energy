@@ -2,6 +2,7 @@ import React from "react";
 
 import CallForPapers from "./CallForPapers";
 import Header from "../components/Header";
+import EndFooter from "../components/EndFooter";
 // import EndFooter from "../components/EndFooter";
 
 
@@ -28,7 +29,7 @@ const CallForPapersPage: React.FC = () => {
         </div>
       </section>
 
-      {/* <EndFooter /> */}
+      <EndFooter />
     </div>
     </>
   );

@@ -3,6 +3,7 @@ import React from "react";
 // import MobileSidebarMenu from "../components/MobileSidebarMenu";
 import ProgramSchedulePage from "./ProgramSchedulePage";
 import Header from "../components/Header";
+import EndFooter from "../components/EndFooter";
 
 
 const ScrollSchedule: React.FC = () => {
@@ -27,7 +28,7 @@ const ScrollSchedule: React.FC = () => {
       </section>
 
       {/* Footer smoothly at bottom */}
-      {/* <EndFooter /> */}
+      <EndFooter />
     </div>
   );
 };

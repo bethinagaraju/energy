@@ -5,6 +5,7 @@ import React from "react";
 
 import Header from "../components/Header";
 import FAQS from "../components/FAQS";
+import EndFooter from "../components/EndFooter";
 
 const ScrollFaq: React.FC = () => {
   return (
@@ -14,7 +15,7 @@ const ScrollFaq: React.FC = () => {
       <Header />
 
       {/* Main Section */}
-      <section className="flex-grow py-6 px-4 sm:px-8 lg:px-16">
+      <section className="flex-grow py-6 px-4 sm:px-8 lg:px-16 md:mt-44 mt-52 pt-12">
 
         <div className="flex flex-col lg:flex-row gap-8 items-start min-h-[600px]">
 
@@ -57,7 +58,7 @@ const ScrollFaq: React.FC = () => {
       `}</style>
 
       {/* Footer */}
-      {/* <EndFooter /> */}
+      <EndFooter />
 
     </div>
   );

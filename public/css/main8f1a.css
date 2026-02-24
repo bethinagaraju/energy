@@ -10280,6 +10280,13 @@ section.banner-new-bg {
     margin: 0
 }
 
+@media screen and (min-width:1200px) {
+    /* Pull banner up slightly on large screens to reduce gap below header */
+    body section.banner-new-bg {
+        margin-top: -70px !important;
+    }
+}
+
 @media screen and (max-width:1024px) {
     section.banner-new-bg {
         margin-bottom: 40px

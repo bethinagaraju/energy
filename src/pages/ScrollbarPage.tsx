@@ -4,6 +4,7 @@ import React from "react";
 import ScientificSession from "../components/ScientificSession";
 import Header from "../components/Header";
 import SessionTypesSection from "../components/SessionTypesSection";
+import EndFooter from "../components/EndFooter";
 
 
 const ScrollbarPage: React.FC = () => {
@@ -49,7 +50,7 @@ const ScrollbarPage: React.FC = () => {
       `}</style>
 
       {/* Footer */}
-      {/* <EndFooter /> */}
+      <EndFooter />
     </div>
   );
 };

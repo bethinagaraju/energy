@@ -1,12 +1,13 @@
 import React from "react";
 import Header from "../components/Header";
 import CallForSpeakers from "./CallForSpeakers";
+import EndFooter from "../components/EndFooter";
 
 
 
 const CallForSpeakersPage: React.FC = () => {
   return (
-    <>
+    <section>
 
 
 
@@ -15,7 +16,7 @@ const CallForSpeakersPage: React.FC = () => {
       <Header />
 
       {/* Main Section */}
-      <section className="flex-grow py-6 px-4 sm:px-8 lg:px-16">
+      <section className="flex-grow py-3 px-4 sm:px-8 lg:px-16">
 
         <div className="flex flex-col lg:flex-row gap-8 items-start min-h-[600px]">
 
@@ -27,9 +28,10 @@ const CallForSpeakersPage: React.FC = () => {
         </div>
       </section>
 
- 
+ <EndFooter />
     </div>
-    </>
+    
+    </section>
   );
 };
 
