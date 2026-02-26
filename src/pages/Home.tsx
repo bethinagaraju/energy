@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Header from '../components/Header';
 import './Home.css';
+import Mixcomponents from '../components/Mixcomponents';
 
 const Home: React.FC = () => {
   return (
@@ -232,6 +233,12 @@ const Home: React.FC = () => {
               </div>
             </div>
           </div>
+        </section>
+
+        <section>
+
+          <Mixcomponents/>
+
         </section>
 
         <section className="block-module">

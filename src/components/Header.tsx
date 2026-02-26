@@ -208,7 +208,7 @@ const Header: React.FC = () => {
 
 
 <li className="first-level">
-          <Link className="thirdlevel" to="/conference/women-in-electricity">Speakers</Link>
+          <Link className="thirdlevel" to="/speakers">Speakers</Link>
 </li>
 
             <li className="first-level">

@@ -32,6 +32,8 @@ import ConferenceGuidelines from './components/ConferenceGuidelines';
 import ScrollGuidelines from './pages/ScrollGuidelines';
 import ScrollFaq from './pages/ScrollFaq';
 import ScrollCommiteePage from './pages/ScrollCommiteePage';
+import SpeakersPage from './pages/SpeakersPage';
+import AbstractSubmissionPage from './pages/AbstractSubmissionPage';
 
 function App() {
   return (
@@ -74,6 +76,10 @@ function App() {
           <Route path='/faq' element={<ScrollFaq />} />
 
           <Route path='/committee' element={<ScrollCommiteePage/>} />
+
+          <Route path='/speakers' element={<SpeakersPage/>} />
+
+          <Route path='/AbstractSubmission' element={<AbstractSubmissionPage />} />
       {/* Add more routes as needed */}
     </Routes>
   );
